@@ -1,0 +1,33 @@
+THE LAST VERDICT - credits and licences
+
+MUSIC
+Shortened, levelled and looped for this game. The music of the Dead Signal is a further edit of
+"Eyes In The Void" (slowed down, lowered, cut up, with an added rhythm).
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+'Invocation', 'Decoherence', 'Shadows and Dust', 'The Old Ones' and 'Eyes In The Void'
+by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+
+Music: Horrorscape, Bloodmoon Ritual and Forsaken Sanctum by Alexander Nakarada
+(https://creatorchords.com)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+SOUND EFFECTS
+Made for this game, partly from CC0 1.0 recordings.
+Additional sounds: Joseph SARDIN - https://bigsoundbank.com
+and authors on https://opengameart.org
+Loudspeaker lines spoken by eSpeak NG, https://github.com/espeak-ng/espeak-ng
+
+PICTURES AND MODELS
+Made for this game. The painting of the main menu was made with AI (GPT).
+Body shape of the people: MakeHuman, CC0 1.0, https://github.com/makehumancommunity/makehuman
+Mist texture (assets/world/fog.png): Flare: Empyrean Campaign,
+(c) 2010-2013 Clint Bellanger and contributors, https://github.com/flareteam/flare-game
+Licence of that picture: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+
+FONTS (SIL Open Font License 1.1, texts included)
+Grenze, (c) 2019 The Grenze Project Authors
+IM Fell English SC, (c) 2010 Igino Marini
+
+ENGINE
+Godot Engine, MIT licence. See LICENSES_GODOT.txt.
